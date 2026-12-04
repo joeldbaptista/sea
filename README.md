@@ -33,3 +33,11 @@ for them.
 
 The project's objective is to develop a C99 compiler with minimal (ideally no)
 dependencies for the x86_64 architecture.
+
+## Artifact definition
+
+The `sea` C compiler is should compile C99 valid code, and produce assembly code
+for x86_64 architecture, in AT&T notation. The outcome must be able to be assembled by
+`as`, and produce a valid executable. 
+
+The calling convention is **System V AMD64 ABI**; that is, the ABI adopted by Linux.
